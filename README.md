@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 <h1 align="center"> Hi! I am Kanaad</h1>
 
-I'm a graduate student pursuing an MS in Computer Science at UC San Diego, with a passion for data systems, security, cryptography and compiler design.
+I'm a Software Engineer with an MS in Computer Science from UC San Diego, with a passion for data systems, security, cryptography and compiler design.
 
 ## 📫 Let's Connect
 <p align="center">
@@ -28,10 +28,12 @@ I'm a graduate student pursuing an MS in Computer Science at UC San Diego, with 
 
 ## 🔬 What I'm Working On
 
-I'm currently involved in **LLM security research**, exploring prompt injection attacks, adversarial techniques, and building stateful authorization systems for MCP servers. I'm also developing an **ARM ASL (Architecture Specification Language) to Rust compiler**, involving an ANTLR parser integration. I have authored a book and a research paper on Cryptography with everyday objects.
+I've been involved in Agentic Harness building for Robotics Data Cleaning Pipelines. My research includes work in **LLM security**, exploring prompt injection attacks, adversarial techniques, and building stateful authorization systems for MCP servers. I'm also developing an **ARM ASL (Architecture Specification Language) to Rust compiler**, involving an ANTLR parser integration. I have authored a book and a research paper on Cryptography with everyday objects.
 
 ## 💼 Professional Experience
 
+- **Founding Engineer** at Kurral (San Francisco, USA)
+- **Software Engineer** at Cencora Health (Philadelphia, USA)
 - **Software Engineering Intern** at Sigma Computing (San Francisco, USA)
 - **Software Development Engineer 1** at JP Morgan Chase (Mumbai, India)
 
